@@ -27,3 +27,20 @@ alias dk-bash-test='dk-run-test bash'
 alias dk-test='dk-run-test /usr/local/bin/test.sh'
 alias dk-lint='dk-run-test /usr/local/bin/lint.sh'
 alias dk-logs-test='dk-compose-test logs'
+
+# Rails
+alias dk-rails='dk-exec bin/rails'
+alias dk-rake='dk-exec bin/rake'
+alias dk-rubocop='dk-exec bundle exec rubocop'
+alias dk-annotate='dk-exec bundle exec annotate'
+alias dk-sidekiq='dk-compose-dev stop sidekiq && dk-compose-dev up sidekiq'
+
+# Rails test environment
+alias dk-rails-test='dk-run-test bin/rails'
+alias dk-rake-test='dk-run-test bin/rake'
+alias dk-rspec='dk-run-test bundle exec rspec'
+alias dk-minitest='dk-run-test bundle exec rails test'
+
+# Django
+alias dk-django='dk-exec poetry run python manage.py'
+alias dj='dk-django'
